@@ -5,6 +5,7 @@
 ## מה יש כאן
 
 - `index.html` - הדמו הראשי לפרסום ב-GitHub Pages.
+- `preview.html` - עמוד בדיקה עם כפתורי Desktop / Tablet / Mobile.
 - `aperitif-assets/` - תמונות ונכסים שהדמו משתמש בהם.
 - `.nojekyll` - קובץ קטן שמונע מ-GitHub Pages לעבד את האתר דרך Jekyll.
 
@@ -18,6 +19,7 @@
 6. במסך הריפוזיטורי החדש לוחצים `uploading an existing file`.
 7. גוררים פנימה את כל תוכן התיקייה הזו:
    - `index.html`
+   - `preview.html`
    - `.nojekyll`
    - התיקייה `aperitif-assets`
 8. לוחצים `Commit changes`.
@@ -32,6 +34,12 @@
 
 ```text
 https://USERNAME.github.io/aperitif-demo/
+```
+
+עמוד התצוגות יהיה זמין כאן:
+
+```text
+https://USERNAME.github.io/aperitif-demo/preview.html
 ```
 
 אם מעלים לריפוזיטורי בשם `USERNAME.github.io`, הכתובת תהיה:
